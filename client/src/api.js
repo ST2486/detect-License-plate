@@ -1,5 +1,5 @@
 const API_BASE_URL = 'http://localhost:5000';
-const DETECT_API_URL = 'http://localhost:5177';
+const DETECT_API_URL = 'http://localhost:8000';
 
 export async function detectPlate(file) {
   const formData = new FormData();
